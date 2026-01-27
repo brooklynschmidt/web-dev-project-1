@@ -1,6 +1,6 @@
 # Rachit Patel – Personal Portfolio
 
-Home page: [https://rachitpatel.github.io/portfolio/index.html]
+Home page: [https://patelrachit.github.io/web-dev-project-1/]
 
 A modern, interactive portfolio website built with HTML5, CSS3, and vanilla JavaScript ES6+ modules. This repository showcases my journey as a software developer, featuring an interactive terminal interface, dynamic project gallery, and responsive design.
 
@@ -101,7 +101,7 @@ The following features are implemented using **JavaScript with ES6 modules**:
 
 ## 🎥 Video Demonstration
 
-Video demo: [YouTube link will be added here]
+Video demo: [youtube.com/watch?v=EQOmNytIgWE]
 
 ## 📂 Design Document
 
