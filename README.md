@@ -114,6 +114,9 @@ Includes:
 - Design Mockups (color schemes, layouts)
 - Technical Architecture
 
+📊 Project Presentation
+Google Slides: [https://docs.google.com/presentation/d/1Ri4csZ4-cAl2--jnIjurq3TaWyVkJd9yEaUSnCrWh14/edit?usp=sharing]
+
 ## 📸 Screenshots
 
 ![Homepage](./images/home.png)
