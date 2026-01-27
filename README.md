@@ -105,7 +105,7 @@ Video demo: [https://www.youtube.com/watch?v=EQOmNytIgWE]
 
 ## 📂 Design Document
 
-Design Document : [Design document](./design_document/Personal%20Portfolio%20Website%20-%20Design%20Document.pdf)
+Design Document : [Design document](./Design_document/Personal%20Portfolio%20Website%20-%20Design%20Document.pdf)
 
 ## 📊 Project Presentation
 
