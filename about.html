@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Rachit Patel - Software Developer & MS CS Student" />
+    <meta name="description"
+        content="Learn about Rachit Patel's journey as a software developer, technical skills, work experience at Krish Technolabs, and academic achievements at Northeastern University." />
+    <meta name="keywords"
+        content="about rachit patel, software developer experience, technical skills, northeastern university, krish technolabs" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <title>About - Rachit Patel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="terminal-prompt">rachit@dev:~$</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="projects.html">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="terminal.html">Terminal</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Hero -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="display-4 fw-bold gradient-text">About Me</h1>
+            <p class="lead">
+                Software Developer | Problem Solver | Tech Enthusiast
+            </p>
+        </div>
+    </section>
+
+    <!-- Bio Section -->
+    <section class="bio-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <div class="profile-card">
+                        <div class="profile-image-container">
+                            <div class="profile-placeholder">
+                                <img src="assets/myImg.jpg" alt="Rachit Patel" />
+                            </div>
+                        </div>
+                        <div class="profile-info mt-4">
+                            <h3>Rachit Patel</h3>
+                            <p class="text-muted">
+                                MS Computer Science @ Northeastern University
+                            </p>
+                            <div class="location">
+                                <i class="fas fa-map-marker-alt me-2"></i>Boston, MA
+                            </div>
+                            <div class="contact-info mt-3">
+                                <a href="mailto:patel.rachi@northeastern.edu" class="contact-link">
+                                    <i class="fas fa-envelope me-2"></i>patel.rachi@northeastern.edu
+                                </a>
+                                <a href="tel:+18574215474" class="contact-link">
+                                    <i class="fas fa-phone me-2"></i>+1 (857) 421-5474
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="bio-content">
+                        <h2 class="mb-4">Hello! I'm Rachit 👋</h2>
+                        <p class="lead">
+                            I'm a passionate software developer currently pursuing my
+                            Master's in Computer Science at Northeastern University. With
+                            over 2 years of professional experience, I specialize in
+                            building scalable full-stack applications and cloud-based
+                            solutions.
+                        </p>
+                        <p>
+                            My journey in tech began during my Bachelor's in Computer
+                            Engineering at Gujarat Technological University, where I
+                            developed a strong foundation in computer science fundamentals.
+                            Since then, I've had the privilege of working at Krish
+                            Technolabs, where I engineered enterprise solutions processing
+                            150M+ records and built event-driven data pipelines that
+                            improved system efficiency by 35%.
+                        </p>
+                        <p>
+                            Currently, I serve as a Teaching Assistant for Database
+                            Management Systems at Northeastern University, where I mentor
+                            300+ students and help them master SQL, database design, and
+                            normalization concepts. This role has strengthened my
+                            communication skills and deepened my understanding of database
+                            architectures.
+                        </p>
+                        <p>
+                            I'm particularly passionate about building systems that scale,
+                            optimizing performance, and creating intuitive user experiences.
+                            Whether it's architecting microservices, fine-tuning NLP models,
+                            or designing RESTful APIs, I love tackling complex technical
+                            challenges.
+                        </p>
+                        <div class="quick-facts mt-4">
+                            <h4 class="mb-3">Quick Facts</h4>
+                            <ul class="facts-list">
+                                <li>
+                                    <i class="fas fa-check-circle me-2"></i>Rising Star Award
+                                    Winner (2024)
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle me-2"></i>200+ weekly
+                                    downloads on published npm package
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle me-2"></i>Reduced system
+                                    response time by 70% through optimization
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle me-2"></i>Mentored 300+
+                                    students in database systems
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <span class="gradient-text">Technical Skills</span>
+            </h2>
+            <div class="row g-4" id="all-skills-container">
+                <!-- Skills will be dynamically loaded from data.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <span class="gradient-text">Experience</span>
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Jan 2023 - Jan 2025</div>
+                        <h3>Software Developer</h3>
+                        <h4>Krish Technolabs Pvt. Ltd.</h4>
+                        <p class="location">Ahmedabad, India</p>
+                        <ul>
+                            <li>
+                                Built enterprise solutions using React.js, Next.js,
+                                TypeScript, Node.js, and Java
+                            </li>
+                            <li>
+                                Engineered large-scale pricing system processing 150M+
+                                records, lowering response time by 70%
+                            </li>
+                            <li>
+                                Designed event-driven data pipelines using RabbitMQ, Apache
+                                Kafka, and Redis
+                            </li>
+                            <li>
+                                Automated ERP integrations using microservices with Docker and
+                                Kubernetes
+                            </li>
+                            <li>
+                                Improved system reliability by 30% through automated testing
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Sep 2025 - Dec 2025</div>
+                        <h3>Teaching Assistant - Database Management Systems</h3>
+                        <h4>Northeastern University</h4>
+                        <p class="location">Boston, Massachusetts</p>
+                        <ul>
+                            <li>Supported Database Management Systems course (CS-3200)</li>
+                            <li>
+                                Mentored 300+ students on SQL, relational database design, and
+                                normalization
+                            </li>
+                            <li>Held office hours and graded assignments</li>
+                            <li>Taught stored procedures and advanced database concepts</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <span class="gradient-text">Education</span>
+            </h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="education-card">
+                        <div class="edu-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Master of Science - Computer Science</h3>
+                        <h4>Northeastern University</h4>
+                        <p class="edu-date">Jan 2025 - Present</p>
+                        <p class="location">Boston, Massachusetts</p>
+                        <p class="coursework">
+                            <strong>Relevant Coursework:</strong> Algorithms, Artificial
+                            Intelligence, Natural Language Processing
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="education-card">
+                        <div class="edu-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <h3>Bachelor of Engineering - Computer Engineering</h3>
+                        <h4>Gujarat Technological University</h4>
+                        <p class="edu-date">Aug 2019 - Jun 2023</p>
+                        <p class="location">Ahmedabad, India</p>
+                        <p class="coursework">
+                            <strong>Relevant Coursework:</strong> Object Oriented
+                            Programming, Data Structures, Computer Networking
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <span class="gradient-text">Honors & Achievements</span>
+            </h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Rising Star Award</h3>
+                        <p>
+                            Recognized as the top-performing developer at Krish Technolabs
+                            (2024)
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-box-open"></i>
+                        </div>
+                        <h3>Open Source Contribution</h3>
+                        <p>
+                            Published npm package with 200+ weekly downloads simplifying
+                            backend-CMS integration
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 Rachit Patel. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">Built with <i class="fas fa-heart text-danger"></i> using HTML, CSS & JavaScript</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/about.js"></script>
+</body>
+
+</html>

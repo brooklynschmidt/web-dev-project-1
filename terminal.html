@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Rachit Patel - Software Developer">
+    <meta name="description"
+        content="Interactive terminal interface to explore Rachit Patel's portfolio. Type commands like 'help', 'about', 'projects' to navigate through information in a unique way.">
+    <meta name="keywords"
+        content="interactive terminal, portfolio terminal, command line interface, developer portfolio">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <title>Terminal - Rachit Patel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="terminal-prompt">rachit@dev:~$</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="projects.html">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="terminal.html">Terminal</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Terminal Section -->
+    <section class="terminal-section">
+        <div class="container-fluid">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-xl-8">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <div class="terminal-buttons">
+                                <span class="terminal-button red"></span>
+                                <span class="terminal-button yellow"></span>
+                                <span class="terminal-button green"></span>
+                            </div>
+                            <div class="terminal-title">rachit@portfolio:~</div>
+                            <div class="terminal-actions">
+                                <button class="terminal-action" id="clearTerminal" title="Clear">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                                <button class="terminal-action" id="helpTerminal" title="Help">
+                                    <i class="fas fa-question-circle"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="terminal-body" id="terminalBody">
+                            <div class="terminal-output">
+                                <!-- Commands will appear here -->
+                            </div>
+                            <div class="terminal-input-line">
+                                <span class="terminal-prompt">rachit@portfolio:~$</span>
+                                <input type="text" id="terminalInput" class="terminal-input" autofocus
+                                    autocomplete="off" spellcheck="false">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Terminal Info Cards -->
+                    <div class="row g-3 mt-4">
+                        <div class="col-md-4">
+                            <div class="terminal-info-card">
+                                <i class="fas fa-terminal mb-2"></i>
+                                <h6>Interactive Commands</h6>
+                                <p class="small mb-0">Type commands to navigate and explore</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="terminal-info-card">
+                                <i class="fas fa-keyboard mb-2"></i>
+                                <h6>Arrow Keys</h6>
+                                <p class="small mb-0">Use ↑↓ to cycle through command history</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="terminal-info-card">
+                                <i class="fas fa-lightbulb mb-2"></i>
+                                <h6>Tab Completion</h6>
+                                <p class="small mb-0">Press Tab for command suggestions</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Commands -->
+                    <div class="quick-commands mt-4">
+                        <h6 class="mb-3 text-center">Quick Commands:</h6>
+                        <div class="d-flex flex-wrap justify-content-center gap-2">
+                            <button class="quick-cmd-btn" data-command="help">help</button>
+                            <button class="quick-cmd-btn" data-command="about">about</button>
+                            <button class="quick-cmd-btn" data-command="projects">projects</button>
+                            <button class="quick-cmd-btn" data-command="skills">skills</button>
+                            <button class="quick-cmd-btn" data-command="experience">experience</button>
+                            <button class="quick-cmd-btn" data-command="contact">contact</button>
+                            <button class="quick-cmd-btn" data-command="clear">clear</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Easter Egg Toast -->
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
+        <div id="easterEggToast" class="toast" role="alert">
+            <div class="toast-header">
+                <strong class="me-auto">🎉 Easter Egg Found!</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body" id="easterEggMessage"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 Rachit Patel. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/data.js"></script>
+    <script type="module" src="js/terminal.js"></script>
+</body>
+
+</html>

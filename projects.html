@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Rachit Patel - Software Developer" />
+    <meta name="description"
+        content="Explore Rachit Patel's portfolio of software development projects including LegalEase, AssistConnectAI, CompareReads, and Formnect. Full-stack, AI/ML, and cloud solutions." />
+    <meta name="keywords"
+        content="software projects, full stack projects, AI ML projects, cloud computing, React projects, Node.js" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <title>Projects - Rachit Patel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="terminal-prompt">rachit@dev:~$</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="projects.html">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="terminal.html">Terminal</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Projects Hero -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="display-4 fw-bold gradient-text">My Projects</h1>
+            <p class="lead">
+                A collection of my work showcasing full-stack development, AI/ML, and
+                cloud solutions
+            </p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="filter-buttons text-center">
+                        <button class="filter-btn active" data-filter="all">
+                            <i class="fas fa-th me-2"></i>All Projects
+                        </button>
+                        <button class="filter-btn" data-filter="fullstack">
+                            <i class="fas fa-layer-group me-2"></i>Full Stack
+                        </button>
+                        <button class="filter-btn" data-filter="ai">
+                            <i class="fas fa-brain me-2"></i>AI/ML
+                        </button>
+                        <button class="filter-btn" data-filter="cloud">
+                            <i class="fas fa-cloud me-2"></i>Cloud
+                        </button>
+                        <button class="filter-btn" data-filter="backend">
+                            <i class="fas fa-server me-2"></i>Backend
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-section py-5">
+        <div class="container">
+            <div class="row g-4" id="projects-container">
+                <!-- Projects will be dynamically loaded from data.js -->
+            </div>
+            <div id="no-projects" class="text-center py-5" style="display: none">
+                <i class="fas fa-folder-open fa-4x text-muted mb-3"></i>
+                <h3>No projects found</h3>
+                <p class="text-muted">Try selecting a different filter</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div class="modal fade" id="projectModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalProjectTitle"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-details">
+                        <div class="project-meta mb-4">
+                            <span class="badge bg-primary me-2" id="modalProjectYear"></span>
+                            <span class="badge bg-secondary" id="modalProjectCategory"></span>
+                        </div>
+                        <p id="modalProjectDescription" class="mb-4"></p>
+                        <div class="project-highlights mb-4">
+                            <h6 class="fw-bold mb-3">Key Highlights:</h6>
+                            <ul id="modalProjectHighlights"></ul>
+                        </div>
+                        <div class="project-tech mb-4">
+                            <h6 class="fw-bold mb-3">Technologies Used:</h6>
+                            <div id="modalProjectTech" class="tech-tags"></div>
+                        </div>
+                        <div class="project-links" id="modalProjectLinks"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 Rachit Patel. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/data.js"></script>
+    <script type="module" src="js/projects.js"></script>
+</body>
+
+</html>
