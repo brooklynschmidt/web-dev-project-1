@@ -10,6 +10,7 @@ This is the first project for the CS5610 Web Development course at Northeastern 
 Class / Assignment: [https://johnguerra.co/classes/webDevelopment_online_spring_2026/]
 
 The assignment required creating a personal homepage to showcase professional information. The following pages were included:
+
 - A home page with animated features
 - An about page with detailed background
 - A projects page with filtering capabilities
@@ -23,6 +24,7 @@ The site demonstrates responsive design, ES6 module architecture, dynamic conten
 The unique feature of this portfolio is the **Interactive Terminal Interface** on the terminal page.
 
 ### Features:
+
 - Full command-line interface running in the browser
 - 8+ working commands (`help`, `about`, `skills`, `projects`, `experience`, `education`, `contact`, `clear`)
 - Command history with arrow key navigation (↑/↓)
@@ -32,46 +34,32 @@ The unique feature of this portfolio is the **Interactive Terminal Interface** o
 - Unix-like command structure
 
 This component demonstrates advanced JavaScript programming including:
+
 - Dynamic DOM manipulation
 - Event handling (keyboard and click events)
 - Command parsing and routing
 - Data fetching and display
 - Session state management
 
-## 🤖 Use of Generative AI
-
 ### AI Tools Used:
+
 - **Model:** Claude (Anthropic) - Sonnet 4
 - **Version:** Latest (January 2025)
 
 ### AI Usage:
 
-1. **Initial Structure & Boilerplate**
-   - **Prompt:** "Create a modern portfolio website with HTML, CSS, JavaScript using ES6 modules and Bootstrap. Include home, about, projects, and a unique interactive feature."
-   - **Usage:** Generated base HTML structure and responsive CSS framework
-   - **Extent:** ~40% AI-generated, 60% customized
-
-2. **Interactive Terminal Implementation**
+1. **Interactive Terminal Implementation**
    - **Prompt:** "Create an interactive terminal interface in JavaScript that accepts commands like 'help', 'about', 'skills'. Include command history with arrow keys, tab completion, and a command parser. Use ES6 modules."
    - **Usage:** Developed the Terminal functionality and command system
    - **Extent:** ~60% AI-generated core logic, 40% custom commands and styling
 
-3. **Content Generation (Insights Page)**
-   - **Prompt:** "Write technical blog posts about my experience with [React, Spring Boot, AWS, event-driven architecture] based on my resume achievements."
-   - **Usage:** Generated blog content for the insights page (marked as AI-generated)
-   - **Extent:** 90% AI-generated content, edited for accuracy
-
-4. **Code Optimization**
-   - **Prompt:** "Convert this code to ES6 modules with proper imports/exports. Remove classes and make it functional programming style."
-   - **Usage:** Refactored JavaScript to use module syntax and functional patterns
-   - **Extent:** AI-assisted refactoring with manual review
-
-5. **Documentation**
+2. **Documentation**
    - **Prompt:** "Create README with user personas, user stories, installation instructions, and project structure."
    - **Usage:** Generated documentation structure
    - **Extent:** ~70% AI structure, 30% custom details
 
 ### Impact Assessment:
+
 - **Development Speed:** 3-4x faster than manual coding
 - **Code Quality:** Helped implement ES6 best practices and modern patterns
 - **Learning:** Better understanding of module architecture and terminal interfaces
@@ -116,7 +104,6 @@ The following features are implemented using **JavaScript with ES6 modules**:
    - Arrow functions
    - Template literals
    - Destructuring
-   - `const` and `let` (no `var`)
    - Array methods (`map`, `filter`, `forEach`)
 
 ## 🎥 Video Demonstration
@@ -128,6 +115,7 @@ Video demo: [YouTube link will be added here]
 Design document: [https://docs.google.com/document/d/YOUR_DOC_ID/edit?usp=sharing]
 
 Includes:
+
 - User Personas (3 detailed personas)
 - User Stories (10+ with acceptance criteria)
 - Design Mockups (color schemes, layouts)
@@ -135,17 +123,17 @@ Includes:
 
 ## 📸 Screenshots
 
-![Homepage](./images/screenshot.png)
-*Homepage with hero section and animated features*
+![Homepage](./images/home.png)
+_Homepage with hero section and animated features_
 
-![Projects Page](./images/projects-screenshot.png)
-*Filterable project gallery with modal details*
+![Projects Page](./images/projects.png)
+_Filterable project gallery with modal details_
 
-![Terminal Interface](./images/terminal-screenshot.png)
-*Interactive terminal - the unique creative component*
+![Terminal Interface](./images/terminal.png)
+_Interactive terminal - the unique creative component_
 
-![About Page](./images/about-screenshot.png)
-*Professional timeline and skills showcase*
+![About Page](./images/about.png)
+_Professional timeline and skills showcase_
 
 ## 🛠️ Tech Stack
 
@@ -153,38 +141,14 @@ Includes:
 - **CSS3** - Custom styling without preprocessors
 - **JavaScript ES6+** - Modular, functional programming
 - **Bootstrap 5.3** - Responsive grid and components
-- **Font Awesome 6.4** - Icon library
 - **JSON** - Data storage and management
-
-## 📋 Requirements Met
-
-✅ Design Document (User Personas, Stories, Mockups)  
-✅ ES6 Modules (`type="module"` in HTML and JS)  
-✅ Public Deployment Ready (GitHub Pages compatible)  
-✅ Original Component (Interactive Terminal - 200+ lines)  
-✅ Organized File Structure (css/, js/, images/, assets/)  
-✅ Meta Information (author, description, keywords, favicon)  
-✅ Original JavaScript (500+ lines of custom code)  
-✅ Prettier Formatted  
-✅ W3C Compliant HTML  
-✅ ESLint Configuration  
-✅ Image Alt Attributes  
-✅ 5 HTML Pages (index, about, projects, terminal, insights)  
-✅ CSS Classes (no inline styles)  
-✅ Semantic HTML (proper tags)  
-✅ Clean CSS (no !important)  
-✅ Bootstrap Grid System  
-✅ Comprehensive README  
-✅ package.json with dependencies  
-✅ MIT License  
 
 ## 💻 Install & Run Locally
 
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/rachitpatel/portfolio.git
-cd portfolio
+git clone https://github.com/PatelRachit/web-dev-project-1.git .
 ```
 
 2. **Install dependencies:**
@@ -229,7 +193,7 @@ git push origin main
    - Under "Source", select `main` branch
    - Select `/ (root)` folder
    - Click Save
-   - Your site will be live at: `https://yourusername.github.io/portfolio/`
+   - Your site will be live at: `https://patelrachit.github.io/web-dev-project-1/`
 
 ## 🗂️ Project Structure
 
@@ -270,6 +234,7 @@ portfolio/
 ## 🎨 Features
 
 ### Homepage
+
 - Animated particle background
 - Auto-typing text effect ("Software Developer", "Full Stack Engineer", etc.)
 - Live code animation in window
@@ -278,6 +243,7 @@ portfolio/
 - Social media links
 
 ### About Page
+
 - Profile photo with gradient border
 - Detailed biography
 - Skills organized by category
@@ -286,6 +252,7 @@ portfolio/
 - Achievement highlights
 
 ### Projects Page
+
 - Category filtering (All, Full Stack, AI/ML, Cloud, Backend)
 - Project cards with screenshots
 - Click for detailed modal
@@ -293,6 +260,7 @@ portfolio/
 - GitHub and demo links
 
 ### Terminal Page (Unique Feature)
+
 - Interactive command-line interface
 - Working commands: `help`, `about`, `skills`, `projects`, `experience`, `education`, `contact`, `clear`
 - Command history (↑/↓ arrows)
@@ -300,6 +268,7 @@ portfolio/
 - Unix-like experience
 
 ### Insights/Blog Page
+
 - AI-generated technical articles
 - Reading progress bar
 - Professional blog layout
@@ -330,8 +299,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Email:** patel.rachi@northeastern.edu
 - **Phone:** +1 (857) 421-5474
 - **Location:** Boston, MA
-- **LinkedIn:** [linkedin.com/in/yourprofile]
-- **GitHub:** [github.com/yourusername]
+- **LinkedIn:** [https://www.linkedin.com/in/rachit-patel-9b05551ab/]
+- **GitHub:** [https://github.com/PatelRachit]
 
 ## 🙏 Acknowledgments
 
@@ -340,9 +309,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Font Awesome for icons
 - Devicons for technology logos
 - Flaticon for project icons
-
----
-
-**Built with ❤️ by Rachit Patel**  
-*Northeastern University - MS in Computer Science*  
-*January 2025*
