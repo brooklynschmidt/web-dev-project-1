@@ -1,276 +1,240 @@
 {
-    "skills": [
-        {
-            "name": "React.js",
-            "category": "Frontend",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
-            "color": "#61DAFB"
-        },
-        {
-            "name": "Node.js",
-            "category": "Backend",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
-            "color": "#339933"
-        },
-        {
-            "name": "Python",
-            "category": "Languages",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
-            "color": "#3776AB"
-        },
-        {
-            "name": "Java",
-            "category": "Languages",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
-            "color": "#007396"
-        },
-        {
-            "name": "TypeScript",
-            "category": "Languages",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
-            "color": "#3178C6"
-        },
-        {
-            "name": "AWS",
-            "category": "Cloud",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg",
-            "color": "#FF9900"
-        },
-        {
-            "name": "Docker",
-            "category": "DevOps",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
-            "color": "#2496ED"
-        },
-        {
-            "name": "Kubernetes",
-            "category": "DevOps",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg",
-            "color": "#326CE5"
-        },
-        {
-            "name": "MongoDB",
-            "category": "Database",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
-            "color": "#47A248"
-        },
-        {
-            "name": "PostgreSQL",
-            "category": "Database",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
-            "color": "#4169E1"
-        },
-        {
-            "name": "Next.js",
-            "category": "Frontend",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
-            "color": "#000000"
-        },
-        {
-            "name": "Spring Boot",
-            "category": "Backend",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg",
-            "color": "#6DB33F"
-        },
-        {
-            "name": "GraphQL",
-            "category": "Backend",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg",
-            "color": "#E10098"
-        },
-        {
-            "name": "Redis",
-            "category": "Database",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg",
-            "color": "#DC382D"
-        },
-        {
-            "name": "Kafka",
-            "category": "Messaging",
-            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg",
-            "color": "#231F20"
-        }
-    ],
-    "projects": [
-        {
-            "id": 1,
-            "title": "LegalEase",
-            "year": 2025,
-            "category": "ai",
-            "description": "Advanced NLP system that simplifies complex legal documents.",
-            "fullDescription": "NLP system designed to make legal documents accessible.",
-            "highlights": [
-                "Fine-tuned multiple transformer models on 60k+ legal documents",
-                "Built end-to-end NLP pipelines using PyTorch",
-                "Improved document readability scores by 45%"
-            ],
-            "technologies": [
-                "Python",
-                "PyTorch",
-                "LLaMA",
-                "FLAN-T5",
-                "BART",
-                "NLP"
-            ],
-            "icon": "assets/leagalEase.png",
-            "github": "#",
-            "demo": "#"
-        },
-        {
-            "id": 2,
-            "title": "AssistConnectAI",
-            "year": 2025,
-            "category": "fullstack",
-            "description": "Real-time speech-to-text order processing system.",
-            "fullDescription": "Order processing system combining speech recognition.",
-            "highlights": [
-                "Implemented speech-to-text pipeline",
-                "Built real-time order synchronization with WebSocket",
-                "Reduced manual order processing time by 40%"
-            ],
-            "technologies": [
-                "React",
-                "Node.js",
-                "WebSocket",
-                "WebUSB",
-                "AWS EC2"
-            ],
-            "icon": "assets/assistConnectAi.png",
-            "github": "#",
-            "demo": "#"
-        },
-        {
-            "id": 3,
-            "title": "CompareReads",
-            "year": 2024,
-            "category": "fullstack",
-            "description": "High-performance book comparison platform.",
-            "fullDescription": "Book discovery and comparison platform.",
-            "highlights": [
-                "Developed RESTful APIs with Spring Boot",
-                "Leveraged Elasticsearch for fuzzy search on 100k+ books",
-                "Improved query performance by 40%"
-            ],
-            "technologies": [
-                "Spring Boot",
-                "Next.js",
-                "Elasticsearch",
-                "Redis"
-            ],
-            "icon": "assets/compareReads.png",
-            "github": "#",
-            "demo": "#"
-        },
-        {
-            "id": 4,
-            "title": "Formnect",
-            "year": 2024,
-            "category": "cloud",
-            "description": "Serverless SaaS platform for managing contact forms.",
-            "fullDescription": "Serverless contact form management platform.",
-            "highlights": [
-                "Built serverless architecture using AWS Lambda",
-                "Implemented DNS verification for domain security",
-                "Reduced form setup time by 80%"
-            ],
-            "technologies": [
-                "Node.js",
-                "MongoDB",
-                "AWS Lambda",
-                "JWT",
-                "React.js"
-            ],
-            "icon": "assets/formnect.png",
-            "github": "#",
-            "demo": "#"
-        },
-        {
-            "id": 5,
-            "title": "Enterprise Pricing System",
-            "year": 2023,
-            "category": "backend",
-            "description": "Large-scale pricing engine processing 150M+ records.",
-            "fullDescription": "High-performance pricing system for massive datasets.",
-            "highlights": [
-                "Processed 150M+ records efficiently",
-                "Implemented database sharding",
-                "Reduced query time by 70%"
-            ],
-            "technologies": [
-                "Java",
-                "AWS EC2",
-                "PostgreSQL",
-                "Redis",
-                "Spring Boot"
-            ],
-            "icon": "assets/pricingSystem.jpg",
-            "github": "#"
-        },
-        {
-            "id": 6,
-            "title": "Sunrise Ecommerce",
-            "year": 2023,
-            "category": "fullstack",
-            "description": "Full-featured e-commerce platform.",
-            "fullDescription": "Complete e-commerce solution with shopping cart and payment integration.",
-            "highlights": [
-                "Built complete shopping experience",
-                "Integrated payment gateways",
-                "Responsive design for all devices"
-            ],
-            "technologies": [
-                "React",
-                "Node.js",
-                "MongoDB",
-                "Stripe",
-                "Express"
-            ],
-            "icon": "assets/sunriseEcomm.png",
-            "github": "#"
-        }
-    ],
-    "experience": [
-        {
-            "title": "Software Developer",
-            "company": "Krish Technolabs Pvt. Ltd.",
-            "location": "Ahmedabad, India",
-            "period": "Jan 2023 - Jan 2025",
-            "responsibilities": [
-                "Built enterprise solutions using React.js, Next.js, Node.js, Java",
-                "Engineered large-scale pricing system processing 150M+ records",
-                "Designed event-driven data pipelines using RabbitMQ, Kafka, Redis"
-            ]
-        },
-        {
-            "title": "Teaching Assistant - Database Management Systems",
-            "company": "Northeastern University",
-            "location": "Boston, Massachusetts",
-            "period": "Sep 2025 - Dec 2025",
-            "responsibilities": [
-                "Supported Database Management Systems course (CS-3200)",
-                "Mentored 300+ students on SQL and database design"
-            ]
-        }
-    ],
-    "contact": {
-        "email": "patel.rachi@northeastern.edu",
-        "phone": "+1 (857) 421-5474",
-        "location": "Boston, MA",
-        "linkedin": "https://linkedin.com",
-        "github": "https://github.com"
+  "skills": [
+    {
+      "name": "React.js",
+      "category": "Frontend",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+      "color": "#61DAFB"
     },
-    "achievements": [
-        {
-            "title": "Rising Star Award",
-            "organization": "Krish Technolabs",
-            "year": 2024,
-            "description": "Top-performing developer"
-        },
-        {
-            "title": "Open Source Contribution",
-            "organization": "npm",
-            "year": 2024,
-            "description": "Published npm package with 200+ weekly downloads"
-        }
-    ]
+    {
+      "name": "Node.js",
+      "category": "Backend",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
+      "color": "#339933"
+    },
+    {
+      "name": "Python",
+      "category": "Languages",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+      "color": "#3776AB"
+    },
+    {
+      "name": "Java",
+      "category": "Languages",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
+      "color": "#007396"
+    },
+    {
+      "name": "TypeScript",
+      "category": "Languages",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
+      "color": "#3178C6"
+    },
+    {
+      "name": "AWS",
+      "category": "Cloud",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg",
+      "color": "#FF9900"
+    },
+    {
+      "name": "Docker",
+      "category": "DevOps",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
+      "color": "#2496ED"
+    },
+    {
+      "name": "Kubernetes",
+      "category": "DevOps",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg",
+      "color": "#326CE5"
+    },
+    {
+      "name": "MongoDB",
+      "category": "Database",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
+      "color": "#47A248"
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "Database",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
+      "color": "#4169E1"
+    },
+    {
+      "name": "Next.js",
+      "category": "Frontend",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
+      "color": "#000000"
+    },
+    {
+      "name": "Spring Boot",
+      "category": "Backend",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg",
+      "color": "#6DB33F"
+    },
+    {
+      "name": "GraphQL",
+      "category": "Backend",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg",
+      "color": "#E10098"
+    },
+    {
+      "name": "Redis",
+      "category": "Database",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg",
+      "color": "#DC382D"
+    },
+    {
+      "name": "Kafka",
+      "category": "Messaging",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg",
+      "color": "#231F20"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "LegalEase",
+      "year": 2025,
+      "category": "ai",
+      "description": "Advanced NLP system that simplifies complex legal documents.",
+      "fullDescription": "NLP system designed to make legal documents accessible.",
+      "highlights": [
+        "Fine-tuned multiple transformer models on 60k+ legal documents",
+        "Built end-to-end NLP pipelines using PyTorch",
+        "Improved document readability scores by 45%"
+      ],
+      "technologies": ["Python", "PyTorch", "LLaMA", "FLAN-T5", "BART", "NLP"],
+      "icon": "assets/leagalEase.png",
+      "github": "#",
+      "demo": "#"
+    },
+    {
+      "id": 2,
+      "title": "AssistConnectAI",
+      "year": 2025,
+      "category": "fullstack",
+      "description": "Real-time speech-to-text order processing system.",
+      "fullDescription": "Order processing system combining speech recognition.",
+      "highlights": [
+        "Implemented speech-to-text pipeline",
+        "Built real-time order synchronization with WebSocket",
+        "Reduced manual order processing time by 40%"
+      ],
+      "technologies": ["React", "Node.js", "WebSocket", "WebUSB", "AWS EC2"],
+      "icon": "assets/assistConnectAi.png",
+      "github": "#",
+      "demo": "#"
+    },
+    {
+      "id": 3,
+      "title": "CompareReads",
+      "year": 2024,
+      "category": "fullstack",
+      "description": "High-performance book comparison platform.",
+      "fullDescription": "Book discovery and comparison platform.",
+      "highlights": [
+        "Developed RESTful APIs with Spring Boot",
+        "Leveraged Elasticsearch for fuzzy search on 100k+ books",
+        "Improved query performance by 40%"
+      ],
+      "technologies": ["Spring Boot", "Next.js", "Elasticsearch", "Redis"],
+      "icon": "assets/compareReads.png",
+      "github": "#",
+      "demo": "#"
+    },
+    {
+      "id": 4,
+      "title": "Formnect",
+      "year": 2024,
+      "category": "cloud",
+      "description": "Serverless SaaS platform for managing contact forms.",
+      "fullDescription": "Serverless contact form management platform.",
+      "highlights": [
+        "Built serverless architecture using AWS Lambda",
+        "Implemented DNS verification for domain security",
+        "Reduced form setup time by 80%"
+      ],
+      "technologies": ["Node.js", "MongoDB", "AWS Lambda", "JWT", "React.js"],
+      "icon": "assets/formnect.png",
+      "github": "#",
+      "demo": "#"
+    },
+    {
+      "id": 5,
+      "title": "Enterprise Pricing System",
+      "year": 2023,
+      "category": "backend",
+      "description": "Large-scale pricing engine processing 150M+ records.",
+      "fullDescription": "High-performance pricing system for massive datasets.",
+      "highlights": [
+        "Processed 150M+ records efficiently",
+        "Implemented database sharding",
+        "Reduced query time by 70%"
+      ],
+      "technologies": ["Java", "AWS EC2", "PostgreSQL", "Redis", "Spring Boot"],
+      "icon": "assets/pricingSystem.jpg",
+      "github": "#"
+    },
+    {
+      "id": 6,
+      "title": "Sunrise Ecommerce",
+      "year": 2023,
+      "category": "fullstack",
+      "description": "Full-featured e-commerce platform.",
+      "fullDescription": "Complete e-commerce solution with shopping cart and payment integration.",
+      "highlights": [
+        "Built complete shopping experience",
+        "Integrated payment gateways",
+        "Responsive design for all devices"
+      ],
+      "technologies": ["React", "Node.js", "MongoDB", "Stripe", "Express"],
+      "icon": "assets/sunriseEcomm.png",
+      "github": "#"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Software Developer",
+      "company": "Krish Technolabs Pvt. Ltd.",
+      "location": "Ahmedabad, India",
+      "period": "Jan 2023 - Jan 2025",
+      "responsibilities": [
+        "Built enterprise solutions using React.js, Next.js, Node.js, Java",
+        "Engineered large-scale pricing system processing 150M+ records",
+        "Designed event-driven data pipelines using RabbitMQ, Kafka, Redis"
+      ]
+    },
+    {
+      "title": "Teaching Assistant - Database Management Systems",
+      "company": "Northeastern University",
+      "location": "Boston, Massachusetts",
+      "period": "Sep 2025 - Dec 2025",
+      "responsibilities": [
+        "Supported Database Management Systems course (CS-3200)",
+        "Mentored 300+ students on SQL and database design"
+      ]
+    }
+  ],
+  "contact": {
+    "email": "patel.rachi@northeastern.edu",
+    "phone": "+1 (857) 421-5474",
+    "location": "Boston, MA",
+    "linkedin": "https://linkedin.com",
+    "github": "https://github.com"
+  },
+  "achievements": [
+    {
+      "title": "Rising Star Award",
+      "organization": "Krish Technolabs",
+      "year": 2024,
+      "description": "Top-performing developer"
+    },
+    {
+      "title": "Open Source Contribution",
+      "organization": "npm",
+      "year": 2024,
+      "description": "Published npm package with 200+ weekly downloads"
+    }
+  ]
 }

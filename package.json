@@ -1,37 +1,37 @@
 {
-    "name": "rachit-patel-portfolio",
-    "version": "1.0.0",
-    "description": "Personal portfolio website for Rachit Patel - Software Developer and MS CS student at Northeastern University",
-    "type": "module",
-    "main": "index.html",
-    "scripts": {
-        "start": "http-server -p 8000 -o",
-        "lint": "eslint .",
-        "lint:fix": "eslint . --fix",
-        "format": "prettier --write \"**/*.{html,css,js,json,md}\""
-    },
-    "keywords": [
-        "portfolio",
-        "personal-website",
-        "developer",
-        "northeastern",
-        "software-engineer"
-    ],
-    "author": "Rachit Patel <patel.rachi@northeastern.edu>",
-    "license": "MIT",
-    "devDependencies": {
-        "@eslint/css": "^0.14.1",
-        "@eslint/js": "^9.39.2",
-        "@eslint/json": "^0.14.0",
-        "@eslint/markdown": "^7.5.1",
-        "eslint": "^8.57.1",
-        "globals": "^17.1.0",
-        "http-server": "^14.1.1",
-        "prettier": "^3.0.0"
-    },
-    "repository": {
-        "type": "git",
-        "url": "https://github.com/rachitpatel/portfolio"
-    },
-    "homepage": "https://rachitpatel.github.io/portfolio"
+  "name": "rachit-patel-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for Rachit Patel - Software Developer and MS CS student at Northeastern University",
+  "type": "module",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8000 -o",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write \"**/*.{html,css,js,json,md}\""
+  },
+  "keywords": [
+    "portfolio",
+    "personal-website",
+    "developer",
+    "northeastern",
+    "software-engineer"
+  ],
+  "author": "Rachit Patel <patel.rachi@northeastern.edu>",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/css": "^0.14.1",
+    "@eslint/js": "^9.39.2",
+    "@eslint/json": "^0.14.0",
+    "@eslint/markdown": "^7.5.1",
+    "eslint": "^8.57.1",
+    "globals": "^17.1.0",
+    "http-server": "^14.1.1",
+    "prettier": "^3.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rachitpatel/portfolio"
+  },
+  "homepage": "https://rachitpatel.github.io/portfolio"
 }

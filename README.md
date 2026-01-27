@@ -101,11 +101,11 @@ The following features are implemented using **JavaScript with ES6 modules**:
 
 ## 🎥 Video Demonstration
 
-Video demo: [youtube.com/watch?v=EQOmNytIgWE]
+Video demo: [https://www.youtube.com/watch?v=EQOmNytIgWE]
 
 ## 📂 Design Document
 
-Design document: [https://docs.google.com/document/d/YOUR_DOC_ID/edit?usp=sharing]
+Design document: [https://docs.google.com/document/d/1P3YhI_EhC0Fe_cjpmqowbpLRbAhQOUpM8euYfDAgZ3g/edit?tab=t.0#heading=h.r2g3phcvm5c7]
 
 Includes:
 
