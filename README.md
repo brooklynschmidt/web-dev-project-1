@@ -58,13 +58,6 @@ This component demonstrates advanced JavaScript programming including:
    - **Usage:** Generated documentation structure
    - **Extent:** ~70% AI structure, 30% custom details
 
-### Impact Assessment:
-
-- **Development Speed:** 3-4x faster than manual coding
-- **Code Quality:** Helped implement ES6 best practices and modern patterns
-- **Learning:** Better understanding of module architecture and terminal interfaces
-- **Creativity:** AI suggested terminal interface as unique differentiator
-
 **Note:** All AI-generated code was thoroughly reviewed, tested, and customized to meet specific project requirements. The terminal interface logic was significantly enhanced beyond initial AI suggestions.
 
 ## ⚙️ JavaScript Features
@@ -195,42 +188,6 @@ git push origin main
    - Click Save
    - Your site will be live at: `https://patelrachit.github.io/web-dev-project-1/`
 
-## 🗂️ Project Structure
-
-```
-portfolio/
-├── index.html              # Homepage with hero and stats
-├── about.html              # About page with timeline
-├── projects.html           # Projects with filtering
-├── terminal.html           # Interactive terminal (unique feature)
-├── insights.html           # Tech blog (AI-generated)
-├── data.json              # All portfolio data (projects, skills, contact)
-├── css/
-│   └── style.css          # All styles (light theme, no variables)
-├── js/
-│   ├── main.js            # Homepage functionality
-│   ├── about.js           # About page functionality
-│   ├── projects.js        # Projects filtering & modal
-│   ├── terminal.js        # Terminal interface
-│   └── insights.js        # Blog reading progress
-├── assets/
-│   ├── myImg.jpg          # Profile photo
-│   ├── leagalEase.png     # Project screenshots
-│   ├── asistConnectAi.png
-│   ├── compareReads.png
-│   ├── formnect.png
-│   ├── pricingSystem.jpg
-│   └── sunriseEcomm.png
-├── images/
-│   └── favicon.svg        # Site favicon
-├── package.json           # Dependencies and scripts
-├── eslint.config.js       # ESLint configuration
-├── .prettierrc            # Prettier configuration
-├── LICENSE                # MIT License
-├── README.md              # This file
-└── DESIGN.md              # Design document
-```
-
 ## 🎨 Features
 
 ### Homepage
@@ -267,13 +224,6 @@ portfolio/
 - Quick command buttons
 - Unix-like experience
 
-### Insights/Blog Page
-
-- AI-generated technical articles
-- Reading progress bar
-- Professional blog layout
-- Responsive design
-
 ## 📱 Responsive Design
 
 - Mobile-first approach
@@ -301,11 +251,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Location:** Boston, MA
 - **LinkedIn:** [https://www.linkedin.com/in/rachit-patel-9b05551ab/]
 - **GitHub:** [https://github.com/PatelRachit]
-
-## 🙏 Acknowledgments
-
-- Course Instructor: John Guerra
-- Bootstrap Team for the framework
-- Font Awesome for icons
-- Devicons for technology logos
-- Flaticon for project icons
