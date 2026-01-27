@@ -105,14 +105,7 @@ Video demo: [https://www.youtube.com/watch?v=EQOmNytIgWE]
 
 ## 📂 Design Document
 
-[Design document](./design_document/Personal%20Portfolio%20Website%20-%20Design%20Document.pdf)
-
-Includes:
-
-- User Personas (3 detailed personas)
-- User Stories (10+ with acceptance criteria)
-- Design Mockups (color schemes, layouts)
-- Technical Architecture
+Design Document : [Design document](./design_document/Personal%20Portfolio%20Website%20-%20Design%20Document.pdf)
 
 ## 📊 Project Presentation
 
