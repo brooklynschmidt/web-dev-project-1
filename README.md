@@ -105,7 +105,7 @@ Video demo: [https://www.youtube.com/watch?v=EQOmNytIgWE]
 
 ## 📂 Design Document
 
-Design document: [https://docs.google.com/document/d/1P3YhI_EhC0Fe_cjpmqowbpLRbAhQOUpM8euYfDAgZ3g/edit?tab=t.0#heading=h.r2g3phcvm5c7]
+[Design document](./design_document/Personal%20Portfolio%20Website%20-%20Design%20Document.pdf)
 
 Includes:
 
@@ -114,7 +114,8 @@ Includes:
 - Design Mockups (color schemes, layouts)
 - Technical Architecture
 
-📊 Project Presentation
+## 📊 Project Presentation
+
 Google Slides: [https://docs.google.com/presentation/d/1Ri4csZ4-cAl2--jnIjurq3TaWyVkJd9yEaUSnCrWh14/edit?usp=sharing]
 
 ## 📸 Screenshots
