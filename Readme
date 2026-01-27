@@ -39,6 +39,7 @@ This feature provides an interactive, memorable way for visitors to explore the 
 ## 🛠️ Technical Implementation
 
 ### Technologies Used
+
 - **HTML5**: Semantic markup with proper structure
 - **CSS3**: Modern styling with CSS Grid, Flexbox, animations
 - **JavaScript ES6+**: Modules, classes, arrow functions, template literals
@@ -46,7 +47,9 @@ This feature provides an interactive, memorable way for visitors to explore the 
 - **Font Awesome**: Icon library
 
 ### ES6 Modules Structure
+
 All JavaScript files use ES6 module syntax:
+
 ```javascript
 // Export in data.js
 export const portfolioData = { ... };
@@ -56,10 +59,11 @@ import { portfolioData } from './data.js';
 ```
 
 ### File Organization
+
 ```
 portfolio/
 ├── index.html              # Home page
-├── about.html              # About page  
+├── about.html              # About page
 ├── projects.html           # Projects page
 ├── terminal.html           # Interactive terminal
 ├── insights.html           # AI-generated blog
@@ -84,6 +88,7 @@ portfolio/
 ## 📋 Assignment Requirements Checklist
 
 ### Core Requirements
+
 - ✅ **Design Document**: Included below (User Personas, User Stories, Mockups)
 - ✅ **ES6 Modules**: All JS files use `type="module"` and import/export syntax
 - ✅ **Public Deployment**: Ready for GitHub Pages/Netlify deployment
@@ -107,18 +112,21 @@ portfolio/
 ## 📐 Design Document
 
 ### Project Description
+
 A modern, interactive portfolio website showcasing software development skills, projects, and experience. The site features a unique terminal interface for an engaging user experience while maintaining professional presentation of technical capabilities.
 
 ### User Personas
 
 **Persona 1: The Hiring Manager**
+
 - **Name**: Sarah Chen
 - **Role**: Senior Tech Recruiter at a startup
 - **Goals**: Quickly assess technical skills and project experience
 - **Needs**: Clear project descriptions, technology stack visibility, contact information
 - **Tech Savvy**: Medium - comfortable with web interfaces
 
-**Persona 2: The Technical Interviewer**  
+**Persona 2: The Technical Interviewer**
+
 - **Name**: David Rodriguez
 - **Role**: Senior Software Engineer
 - **Goals**: Evaluate coding style, problem-solving approach, technical depth
@@ -126,7 +134,8 @@ A modern, interactive portfolio website showcasing software development skills, 
 - **Tech Savvy**: High - appreciates creative technical implementations
 
 **Persona 3: The Fellow Developer**
-- **Name**: Alex Kim  
+
+- **Name**: Alex Kim
 - **Role**: Full-stack developer and open-source contributor
 - **Goals**: Connect with peers, discover interesting projects, get inspiration
 - **Needs**: Interactive features, GitHub links, technical blog content
@@ -135,23 +144,24 @@ A modern, interactive portfolio website showcasing software development skills, 
 ### User Stories
 
 1. **As a hiring manager**, I want to quickly see the candidate's key skills and projects, so I can determine if they match our job requirements.
-   - *Acceptance*: Homepage displays skills prominently with filterable projects section
+   - _Acceptance_: Homepage displays skills prominently with filterable projects section
 
 2. **As a technical interviewer**, I want to explore the candidate's work in detail, so I can prepare specific technical questions.
-   - *Acceptance*: Project cards expand to show detailed tech stack, challenges, and solutions
+   - _Acceptance_: Project cards expand to show detailed tech stack, challenges, and solutions
 
 3. **As a fellow developer**, I want an engaging way to browse the portfolio, so I have a memorable experience.
-   - *Acceptance*: Terminal interface provides interactive command-line navigation
+   - _Acceptance_: Terminal interface provides interactive command-line navigation
 
 4. **As any visitor**, I want the site to work on my phone, so I can review it anywhere.
-   - *Acceptance*: Fully responsive design works on mobile, tablet, and desktop
+   - _Acceptance_: Fully responsive design works on mobile, tablet, and desktop
 
 5. **As a recruiter**, I want clear contact information, so I can easily reach out.
-   - *Acceptance*: Contact details visible in multiple locations with one-click email
+   - _Acceptance_: Contact details visible in multiple locations with one-click email
 
 ### Design Mockups
 
 **Color Scheme:**
+
 - Primary: `#6366f1` (Indigo)
 - Secondary: `#8b5cf6` (Purple)
 - Accent: `#ec4899` (Pink)
@@ -159,6 +169,7 @@ A modern, interactive portfolio website showcasing software development skills, 
 - Card BG: `#1e293b`
 
 **Layout:**
+
 - Fixed navigation bar with smooth scroll
 - Hero section with particle animations
 - Grid-based project cards
@@ -166,6 +177,7 @@ A modern, interactive portfolio website showcasing software development skills, 
 - Terminal with full-screen interface
 
 **Typography:**
+
 - Headings: Inter, bold
 - Body: Inter, regular
 - Code/Terminal: Fira Code, monospace
@@ -173,6 +185,7 @@ A modern, interactive portfolio website showcasing software development skills, 
 ## 🚀 Instructions to Build
 
 ### Prerequisites
+
 - Modern web browser (Chrome, Firefox, Safari, Edge)
 - Node.js and npm (for development tools)
 - Text editor (VS Code recommended)
@@ -180,28 +193,33 @@ A modern, interactive portfolio website showcasing software development skills, 
 ### Development Setup
 
 1. **Clone the repository**
+
 ```bash
 git clone https://github.com/rachitpatel/portfolio.git
 cd portfolio
 ```
 
 2. **Install dependencies**
+
 ```bash
 npm install
 ```
 
 3. **Run locally**
+
 ```bash
 npm start
 # Opens on http://localhost:8000
 ```
 
 4. **Format code**
+
 ```bash
 npm run format
 ```
 
 5. **Lint code**
+
 ```bash
 npm run lint
 ```
@@ -209,6 +227,7 @@ npm run lint
 ### Deployment
 
 #### GitHub Pages
+
 ```bash
 # Push to GitHub
 git add .
@@ -220,15 +239,18 @@ git push origin main
 ```
 
 #### Netlify
+
 1. Drag and drop the project folder to Netlify
 2. Or connect GitHub repository for automatic deploys
 
 ### No Build Process Required
+
 This is a static site with no build step. Simply open `index.html` in a browser or serve the files with any static file server.
 
 ## 🤖 Use of GenAI Tools
 
 ### Tools Used
+
 - **Claude (Anthropic)** - Claude Sonnet 4
 - **Version**: Latest (January 2025)
 
@@ -255,6 +277,7 @@ This is a static site with no build step. Simply open `index.html` in a browser 
    - **Usage**: Generated this README structure
 
 ### GenAI Impact
+
 - **Productivity**: 3-4x faster development
 - **Code Quality**: Helped implement best practices and ES6 features
 - **Creativity**: Suggested terminal interface as unique feature
@@ -281,8 +304,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 **Built with ❤️ by Rachit Patel**  
-*Northeastern University - MS in Computer Science*
-
+_Northeastern University - MS in Computer Science_
 
 ### Pages
 
@@ -408,10 +430,10 @@ Edit CSS variables in `css/style.css`:
 
 ```css
 :root {
-    --primary-color: #6366f1;
-    --secondary-color: #8b5cf6;
-    --accent-color: #ec4899;
-    /* Add more custom colors */
+  --primary-color: #6366f1;
+  --secondary-color: #8b5cf6;
+  --accent-color: #ec4899;
+  /* Add more custom colors */
 }
 ```
 
@@ -420,6 +442,7 @@ Edit CSS variables in `css/style.css`:
 The interactive terminal supports many commands:
 
 ### Portfolio Commands
+
 - `about` - Learn about Rachit
 - `skills` - View technical skills
 - `projects` - Browse project portfolio
@@ -429,6 +452,7 @@ The interactive terminal supports many commands:
 - `social` - View social media links
 
 ### System Commands
+
 - `ls` - List directory contents
 - `cat [file]` - Read file contents
 - `pwd` - Print working directory
@@ -438,6 +462,7 @@ The interactive terminal supports many commands:
 - `echo [text]` - Print text
 
 ### Fun Commands (Easter Eggs!)
+
 - `matrix` - Enter the Matrix 🟢
 - `hack` - Hacker mode 👨‍💻
 - `coffee` - Get a coffee ☕
@@ -447,6 +472,7 @@ The interactive terminal supports many commands:
 - `theme` - Change theme 🎨
 
 ### Navigation
+
 - **↑/↓ arrows** - Navigate command history
 - **Tab** - Autocomplete commands
 - **Click quick buttons** - Run commands instantly
@@ -454,6 +480,7 @@ The interactive terminal supports many commands:
 ## 🎨 Design Features
 
 ### Animations
+
 - Particle system in hero section
 - Typing effect with multiple phrases
 - Scroll-triggered animations
@@ -461,6 +488,7 @@ The interactive terminal supports many commands:
 - Smooth page transitions
 
 ### Interactive Elements
+
 - Filter buttons for projects
 - Project detail modals
 - Animated statistics counter
@@ -468,6 +496,7 @@ The interactive terminal supports many commands:
 - Terminal with full command system
 
 ### Responsive Design
+
 - Mobile-first approach
 - Breakpoints for all screen sizes
 - Touch-friendly interface
@@ -476,6 +505,7 @@ The interactive terminal supports many commands:
 ## 🔧 Technical Details
 
 ### Technologies Used
+
 - **HTML5** - Semantic markup
 - **CSS3** - Custom properties, animations, flexbox, grid
 - **JavaScript (ES6+)** - Modern JS features
@@ -484,12 +514,14 @@ The interactive terminal supports many commands:
 - **Google Fonts** - Typography (Inter)
 
 ### Browser Support
+
 - Chrome (latest)
 - Firefox (latest)
 - Safari (latest)
 - Edge (latest)
 
 ### Performance
+
 - No external dependencies beyond Bootstrap and Font Awesome
 - Optimized animations using CSS transforms
 - Lazy loading for images (if added)
@@ -525,16 +557,19 @@ Update your social links in multiple places:
 ## 🐛 Troubleshooting
 
 ### Projects not showing?
+
 - Check `js/data.js` syntax
 - Open browser console for errors
 - Verify all files are in correct directories
 
 ### Animations not working?
+
 - Check browser compatibility
 - Disable browser extensions temporarily
 - Clear browser cache
 
 ### Terminal not responding?
+
 - Ensure `js/terminal.js` is loaded
 - Check browser console for errors
 - Try refreshing the page
@@ -554,5 +589,3 @@ This is a personal project, but suggestions are welcome! If you find bugs or hav
 - **Location**: Boston, MA
 
 ---
-
-Built with ❤️ by Rachit Patel
