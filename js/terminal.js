@@ -11,6 +11,7 @@ async function loadData() {
   try {
     const response = await fetch("data/data.json");
     portfolioData = await response.json();
+    if (!response.ok) throw new Error("Failed to load data")
   } catch (error) {
     console.error("Error loading data:", error);
   }
@@ -20,6 +21,7 @@ function setupTerminal() {
   const input = document.getElementById("terminalInput");
   const output = document.querySelector(".terminal-output");
 
+  // probably don't want to use inner-style here, maybe add a class?
   output.innerHTML =
     '<p style="color: #10b981">Type "help" to see available commands</p>';
 
@@ -63,6 +65,7 @@ function handleCommand(cmd) {
   commandHistory.push(cmd);
   historyIndex = commandHistory.length;
 
+  // probably don't want inline styles, you use this color twice so a class would eliminate unnecessary typing and errors
   addOutput(`<span style="color: #10b981">$</span> ${cmd}`);
 
   const parts = cmd.split(" ");
@@ -82,6 +85,7 @@ function handleCommand(cmd) {
   if (commands[command]) {
     commands[command]();
   } else {
+    // no need for inline styles
     addOutput(
       `<span style="color: #ef4444">Command not found: ${command}</span>`,
     );
@@ -116,6 +120,7 @@ function addOutput(content) {
 }
 
 function showHelp() {
+  // don't use inline styles, you've used the same color 3 times so a class would help here and prevent errors!
   const help = `
 <span style="color: #10b981">Available Commands:</span>
 
@@ -132,6 +137,7 @@ function showHelp() {
 }
 
 function showAbout() {
+  // same comments about inline style
   const about = `
 <span style="color: #10b981">About Rachit Patel</span>
 
@@ -152,7 +158,7 @@ function showSkills() {
   if (!portfolioData) {
     return;
   }
-
+// same comments as above for inline styles
   let output = '<span style="color: #10b981">Technical Skills</span>\n\n';
 
   const categories = {};
@@ -178,7 +184,7 @@ function showProjects() {
   if (!portfolioData) {
     return;
   }
-
+// same comments as above for inline styles
   let output = '<span style="color: #10b981">Projects</span>\n\n';
 
   portfolioData.projects.forEach((project, index) => {
@@ -193,6 +199,7 @@ function showExperience() {
   if (!portfolioData) {
     return;
   }
+// same comments as above for inline styles
 
   let output = '<span style="color: #10b981">Work Experience</span>\n\n';
 
@@ -204,6 +211,7 @@ function showExperience() {
 
   addOutput(output);
 }
+// same comments as above for inline styles
 
 function showEducation() {
   const edu = `
@@ -224,6 +232,7 @@ function showContact() {
   if (!portfolioData) {
     return;
   }
+// same comments as above for inline styles
 
   const contact = `
 <span style="color: #10b981">Contact Information</span>

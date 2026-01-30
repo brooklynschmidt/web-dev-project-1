@@ -15,6 +15,7 @@ async function loadData() {
   try {
     const response = await fetch("data/data.json");
     portfolioData = await response.json();
+    if (!response.ok) throw new Error("Failed to load data");
   } catch (error) {
     console.error("Error loading data:", error);
   }

@@ -8,8 +8,9 @@ document.addEventListener("DOMContentLoaded", async () => {
 
 async function loadData() {
   try {
-    const response = await fetch("data/data.json");
+    const response = await fetch("data/data.json"); 
     portfolioData = await response.json();
+    if (!response.ok) throw new Error("failed to load data.json");
   } catch (error) {
     console.error("Error loading data:", error);
   }
